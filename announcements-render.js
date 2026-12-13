@@ -1,4 +1,4 @@
-/* 【網站名稱】｜最新消息系統（這個檔案不需要修改）
+/* UG娛樂｜最新消息系統（這個檔案不需要修改）
    讀取 articles-data.js，自動產生：
    1. 最新消息列表：announcements.html（分類、分頁）
    2. 單則消息頁：announcement.html?id=最新消息代號
@@ -22,7 +22,7 @@
   var EVERY = (D.articles || []).filter(function (a) { return a && a.id && a.title && !a.draft; }).map(function (a) { return norm(a); });
   /* 最新消息 = 全站內容檔 articles-data.js 裡 category 為「最新消息」的那些 */
   var ALL = EVERY.filter(function (a) { return a.category === NEWS_CAT; });
-  var NAME = SITE.name || '【網站名稱】';
+  var NAME = SITE.name || 'UG娛樂';
   var CATS = (SITE.categories && SITE.categories.length) ? SITE.categories : [NEWS_CAT];
   var PER = +SITE.perPage || 12;
   var each = function (sel, fn) { [].forEach.call(document.querySelectorAll(sel), fn); };
